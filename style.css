@@ -340,3 +340,15 @@ body {
     align-items: center;
   }
 }
+
+.styled-link {
+  color: #00ffff;              /* Aqua text color */
+  text-decoration: none;       /* Remove underline */
+  font-weight: bold;           /* Make it stand out */
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.styled-link:hover {
+  color: #007bff;              /* Change color on hover */
+  text-shadow: 0 0 8px #00ffff; /* Subtle glow effect */
+}
